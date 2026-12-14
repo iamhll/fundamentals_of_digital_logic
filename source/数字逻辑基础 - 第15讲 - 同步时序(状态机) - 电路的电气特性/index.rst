@@ -17,7 +17,6 @@
 ........................................
 .. image:: 幻灯片2.JPG
 .. image:: 幻灯片3.JPG
-.. image:: 幻灯片2.JPG
 .. image:: 幻灯片4.JPG
 .. image:: 幻灯片5.JPG
 .. image:: 幻灯片6.JPG
